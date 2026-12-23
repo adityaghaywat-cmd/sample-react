@@ -34,7 +34,7 @@ function App() {
         Click on the Vite and React logos to learn more
       </p>
 
-      <h3>Version: 2.0.0</h3>
+      <h3>Version: 3.0.0</h3>
     </>
   )
 }
